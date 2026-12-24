@@ -4,44 +4,44 @@
   {
    "code": "ja",
    "name": "日本語",
-   "version": 1,
+   "version": 2,
    "file": "ja.fendralang",
-   "sha256": "f9568a5c0a5aafabf74a2d34582739d46d9565d9d8c33ad3b124e50673647e70"
+   "sha256": "d9c3ab39984b8e61c38ccb59a441dd3294a89addce5be28c93ecdbf8b6b69c9b"
   },
   {
    "code": "ko",
    "name": "한국어",
-   "version": 1,
+   "version": 2,
    "file": "ko.fendralang",
-   "sha256": "38fcd4a7ea8cfc10b9d6620cc7d02c4ae60c3c76f90b2aedce442e4cca09f648"
+   "sha256": "533b7e457ebe05c40478e8c00add90b7a0643ff663bf62c6999d5afc85866fe2"
   },
   {
    "code": "pl",
    "name": "Polski",
-   "version": 1,
+   "version": 2,
    "file": "pl.fendralang",
-   "sha256": "b76882871022a061f5aaf9fcc9870ae171f2b3949a185f8b3d4b822b4d19ce84"
+   "sha256": "5bc97f441843bb915df875c7e78ed614f15e186fda153b045fdb2cb67b322e13"
   },
   {
    "code": "ru",
    "name": "Русский",
-   "version": 1,
+   "version": 2,
    "file": "ru.fendralang",
-   "sha256": "4ed482b46dd741ec86f1ed2b03178e4f09bca6eb7195bc2b3bc520822d4aac5c"
+   "sha256": "a2ef91adf780f1776c2c1a252b8edc11e02da8b6dd453fcc080a2aafea9c038f"
   },
   {
    "code": "tr",
    "name": "Türkçe",
-   "version": 1,
+   "version": 2,
    "file": "tr.fendralang",
-   "sha256": "dc1bed1fc68d38650060cd0ad8e76a7cde9a7942b24a8e9adcb6a8ab211d3a45"
+   "sha256": "35e9b3c1d1961394eddcf6e4c4f0ae43a53c525e5de6f845877bd75d8bb709fb"
   },
   {
    "code": "zh",
    "name": "简体中文",
-   "version": 1,
+   "version": 2,
    "file": "zh.fendralang",
-   "sha256": "8f273a719c11e4f10eb555cc5882965d05da48b44209b61407068aca8358bba4"
+   "sha256": "dfa16818290fd89b4911eca793eb8f1c0392c77ceb5db922acee2c3b5e73087d"
   }
  ]
 }
